@@ -1,52 +1,36 @@
-{
-  "name": "Report a bug",
-  "description": "Describe a problem using Modelucate.",
-  "body": [
-    {
-      "type": "markdown",
-      "attributes": {
-        "value": "**This report will be public.** Remove personal data, credentials and private URLs. [Report security issues privately](https://github.com/drghassanabukar/Modelucate-Feedback/security/advisories/new)."
-      }
-    },
-    {
-      "type": "input",
-      "id": "field0",
-      "attributes": {
-        "label": "Page or tool"
-      },
-      "validations": {
-        "required": true
-      }
-    },
-    {
-      "type": "textarea",
-      "id": "field1",
-      "attributes": {
-        "label": "Steps to reproduce"
-      },
-      "validations": {
-        "required": true
-      }
-    },
-    {
-      "type": "textarea",
-      "id": "field2",
-      "attributes": {
-        "label": "What happened and what did you expect?"
-      },
-      "validations": {
-        "required": true
-      }
-    },
-    {
-      "type": "textarea",
-      "id": "field3",
-      "attributes": {
-        "label": "Browser and operating system"
-      },
-      "validations": {
-        "required": false
-      }
-    }
-  ]
-}
+name: "Report a bug"
+description: "Describe a problem using Modelucate."
+body:
+  -
+    type: "markdown"
+    attributes:
+      value: "**This report will be public.** Remove personal data, credentials and private URLs. [Report security issues privately](https://github.com/drghassanabukar/Modelucate-Feedback/security/advisories/new)."
+  -
+    type: "input"
+    id: "field0"
+    attributes:
+      label: "Page or tool"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "field1"
+    attributes:
+      label: "Steps to reproduce"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "field2"
+    attributes:
+      label: "What happened and what did you expect?"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "field3"
+    attributes:
+      label: "Browser and operating system"
+    validations:
+      required: false
+title: "[bug] "

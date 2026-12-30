@@ -1,10 +1,6 @@
-{
-  "blank_issues_enabled": false,
-  "contact_links": [
-    {
-      "name": "Report a security vulnerability privately",
-      "url": "https://github.com/drghassanabukar/Modelucate-Feedback/security/advisories/new",
-      "about": "Send sensitive details directly to the maintainer."
-    }
-  ]
-}
+blank_issues_enabled: false
+contact_links:
+  -
+    name: "Report a security vulnerability privately"
+    url: "https://github.com/drghassanabukar/Modelucate-Feedback/security/advisories/new"
+    about: "Send sensitive details directly to the maintainer."

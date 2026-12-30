@@ -1,52 +1,36 @@
-{
-  "name": "Suggest a feature",
-  "description": "Describe an improvement to Modelucate.",
-  "body": [
-    {
-      "type": "markdown",
-      "attributes": {
-        "value": "**This report will be public.** Remove personal data, credentials and private URLs. [Report security issues privately](https://github.com/drghassanabukar/Modelucate-Feedback/security/advisories/new)."
-      }
-    },
-    {
-      "type": "textarea",
-      "id": "field0",
-      "attributes": {
-        "label": "What are you trying to do?"
-      },
-      "validations": {
-        "required": true
-      }
-    },
-    {
-      "type": "textarea",
-      "id": "field1",
-      "attributes": {
-        "label": "What gets in your way?"
-      },
-      "validations": {
-        "required": true
-      }
-    },
-    {
-      "type": "textarea",
-      "id": "field2",
-      "attributes": {
-        "label": "What would help?"
-      },
-      "validations": {
-        "required": true
-      }
-    },
-    {
-      "type": "textarea",
-      "id": "field3",
-      "attributes": {
-        "label": "Example or sketch"
-      },
-      "validations": {
-        "required": false
-      }
-    }
-  ]
-}
+name: "Suggest a feature"
+description: "Describe an improvement to Modelucate."
+body:
+  -
+    type: "markdown"
+    attributes:
+      value: "**This report will be public.** Remove personal data, credentials and private URLs. [Report security issues privately](https://github.com/drghassanabukar/Modelucate-Feedback/security/advisories/new)."
+  -
+    type: "textarea"
+    id: "field0"
+    attributes:
+      label: "What are you trying to do?"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "field1"
+    attributes:
+      label: "What gets in your way?"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "field2"
+    attributes:
+      label: "What would help?"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "field3"
+    attributes:
+      label: "Example or sketch"
+    validations:
+      required: false
+title: "[feature] "
