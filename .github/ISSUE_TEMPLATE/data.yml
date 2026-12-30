@@ -1,0 +1,52 @@
+{
+  "name": "Correct a listing",
+  "description": "Flag inaccurate model, hardware, benchmark, news or policy information.",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "**This report will be public.** Remove personal data, credentials and private URLs. [Report security issues privately](https://github.com/drghassanabukar/Modelucate-Feedback/security/advisories/new)."
+      }
+    },
+    {
+      "type": "input",
+      "id": "field0",
+      "attributes": {
+        "label": "Listing name or public URL"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "field1",
+      "attributes": {
+        "label": "What appears to be incorrect?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "field2",
+      "attributes": {
+        "label": "What should it show?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "field3",
+      "attributes": {
+        "label": "Public source for the correction"
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}
